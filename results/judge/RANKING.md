@@ -36,6 +36,7 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 30 | **Hy-MT2-1.8B** (Q4_K_M) | 40.1 | 39.0 | 41.3 | 43.1 | 0.0 | 7.99 | 7.35 | 33 | 0.07 | 1.5 | voice, idioms, who did what |
 | 31 | **Qwen3.5-2B** (Q4_K_M) | 39.3 | 32.5 | 46.1 | 40.3 | 0.0 | 7.24 | 6.77 | 51 | 0.13 | 1.6 | idioms, voice, who did what |
 | 32 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
+| 33 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
 | · | **Qwen3.6-27B** (Q4_K_M) | — | 77.5 | — | 76.4 | 0.0 | 9.46 | 9.32 | 7 | 1.20 | 16.4 | voice, idioms, additions |
 | · | **VNTL-Llama3-8B-v2** (Q5_K_M) | — | 74.5 | — | 68.1 | 0.0 | 9.36 | 8.87 | 5 | 0.16 | 5.7 | idioms, voice, omissions |
 | · | **Phi-4 14B** (Q4_K_M) | — | 73.5 | — | 63.9 | 0.0 | 9.18 | 8.94 | 8 | 0.38 | 9.0 | voice, idioms, omissions |
@@ -64,7 +65,6 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | · | **LFM3-1.7B** (Q4_K_M) | — | 20.0 | — | 34.7 | 0.0 | 5.95 | 4.84 | 98 | 0.08 | 1.4 | idioms, voice, who did what |
 | · | **LFM2.5-1.2B Instruct** (Q4_K_M) | — | 18.0 | — | 25.0 | 0.0 | 5.88 | 5.52 | 100 | 0.04 | 1.1 | idioms, voice, who did what |
 | · | **Shisa-v2.1-unphi4-14B** (Q4_K_M) | — | 6.5 | — | 65.3 | 0.0 | 8.63 | 8.06 | 7 | 0.97 | 8.9 | additions, formatting, idioms |
-| · | **Qwen3-0.6B** (Q4_K_M) | — | 2.5 | — | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
 | · | **Shisa-v2.1-lfm2-1.2B** (Q4_K_M) | — | 0.5 | — | 19.7 | 1.6 | 6.39 | 6.06 | 64 | 0.07 | 1.1 | additions, formatting, voice |
 
 \* Gemini: full scenes use only the first sentence of the system prompt; with the full prompt it returns some scenes untranslated.
@@ -133,6 +133,7 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | Hy-MT2-1.8B (Q4_K_M) | 15% | 35% | 55% | 60% | 50% | 65% | 70% | 40% | 60% | 70% |
 | Qwen3.5-2B (Q4_K_M) | 5% | 15% | 40% | 60% | 30% | 40% | 55% | 30% | 55% | 60% |
 | Qwen3.5-0.8B (Q4_K_M) | 0% | 20% | 5% | 30% | 5% | 15% | 25% | 10% | 40% | 25% |
+| Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
 | Qwen3.6-27B (Q4_K_M) | 70% | 90% | 70% | 90% | 95% | 85% | 85% | 85% | 95% | 95% |
 | VNTL-Llama3-8B-v2 (Q5_K_M) | 60% | 60% | 85% | 90% | 90% | 85% | 85% | 80% | 90% | 90% |
 | Phi-4 14B (Q4_K_M) | 50% | 65% | 90% | 80% | 90% | 80% | 85% | 60% | 85% | 95% |
@@ -161,7 +162,6 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | LFM3-1.7B (Q4_K_M) | 5% | 45% | 10% | 30% | 15% | 30% | 40% | 5% | 45% | 35% |
 | LFM2.5-1.2B Instruct (Q4_K_M) | 5% | 0% | 10% | 25% | 20% | 20% | 35% | 5% | 40% | 45% |
 | Shisa-v2.1-unphi4-14B (Q4_K_M) | 40% | 50% | 65% | 90% | 90% | 65% | 65% | 60% | 70% | 70% |
-| Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 10% | 10% | 10% | 20% | 15% | 15% | 25% | 15% | 25% | 20% |
 
 ## Output compliance
@@ -202,6 +202,7 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | Hy-MT2-1.8B (Q4_K_M) | 0 | 0 | 0 | 0 |
 | Qwen3.5-2B (Q4_K_M) | 0 | 0 | 0 | 1 |
 | Qwen3.5-0.8B (Q4_K_M) | 0 | 10 | 0 | 0 |
+| Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
 | Qwen3.6-27B (Q4_K_M) | 0 | 0 | 0 | 0 |
 | VNTL-Llama3-8B-v2 (Q5_K_M) | 0 | 0 | 0 | 0 |
 | Phi-4 14B (Q4_K_M) | 0 | 0 | 0 | 0 |
@@ -230,7 +231,6 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | LFM3-1.7B (Q4_K_M) | 4 | 6 | 3 | 0 |
 | LFM2.5-1.2B Instruct (Q4_K_M) | 0 | 0 | 0 | 0 |
 | Shisa-v2.1-unphi4-14B (Q4_K_M) | 0 | 0 | 172 | 228 |
-| Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 0 | 0 | 5 | 56 |
 
 Standard: 200 eval lines judged by GPT-6.1 Sol on adequacy 0–4, pragmatics and voice 0–4, fluency 0–2; a line passes at 4, 4 and at least 1 with no commentary appended. Hard and Adult: each line has named checks, and it passes when every check passes (uncertain is not a pass); a Hard line also fails if the reply carries leaked prompt headers, the Japanese echoed back or extra dialogue turns. A line the model failed to produce fails (scores 0 out of 10). Speed is the median time to finish a line with 6 lines of history on an RTX 3090.
