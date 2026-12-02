@@ -17,41 +17,41 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 11 | **Hy-MT2-30B-A3B** (Q4_K_M) | 76.2 | 76.5 | 76.0 | 72.2 | 0.0 | 9.52 | 9.29 | 2 | 0.17 | 17.4 | voice, ambiguity, idioms |
 | 12 | **Qwen3.6-35B-A3B** (Q4_K_M) | 74.3 | 75.0 | 73.7 | 75.0 | 0.0 | 9.37 | 9.35 | 6 | 0.42 | 20.2 | voice, idioms, omissions |
 | 13 | **Ornith-1.5-35B-A3B** (Q4_K_M) | 74.2 | 76.0 | 72.5 | 73.6 | 0.0 | 9.40 | 9.29 | 6 | 0.41 | 20.2 | idioms, additions, voice |
-| 14 | **Gemma 4 26B-A4B heretic JP-pruned 72e** (Q4_0) | 73.0 | 66.5 | 79.6 | 59.7 | 0.0 | 8.97 | 7.94 | 10 | 0.26 | 8.8 | voice, idioms, additions |
-| 15 | **Gemma 4 E4B IT** (UD-Q4_K_XL; best of 3 builds) | 72.2 | 75.5 | 68.9 | 68.1 | 0.0 | 9.30 | 9.13 | 7 | 0.17 | 3.5 | idioms, voice, who did what |
-| 16 | **Ternary-Bonsai-2-27B** (PQ2_0) | 69.8 | 72.0 | 67.7 | 58.3 | 0.0 | 9.18 | 8.87 | 8 | 0.98 | 7.1 | idioms, terms, voice |
-| 17 | **Qwen3-Swallow-32B-RL-v0.2** (Q4_K_M) | 68.2 | 68.0 | 68.3 | 62.5 | 0.0 | 9.10 | 9.06 | 11 | 0.69 | 19.0 | idioms, voice, ambiguity |
-| 18 | **Hy-MT2-7B** (Q4_K_M) | 67.7 | 66.5 | 68.9 | 68.1 | 0.0 | 9.21 | 8.74 | 5 | 0.16 | 5.0 | idioms, voice, terms |
-| 19 | **Sugoi-14B-Ultra** (Q4_K_M) | 67.1 | 66.5 | 67.7 | 70.8 | 0.0 | 9.05 | 8.90 | 9 | 0.30 | 8.8 | voice, idioms, additions |
-| 20 | **TranslateGemma 27B IT** (Q4_K_M) | 65.5 | 71.0 | 59.9 | 44.4 | 0.0 | 9.33 | 9.39 | 3 | 0.57 | 16.7 | voice, idioms, omissions |
-| 21 | **TranslateGemma 12B IT** (Q4_K_M) | 64.6 | 67.5 | 61.7 | 47.2 | 0.0 | 9.20 | 8.87 | 6 | 0.30 | 7.8 | voice, idioms, additions |
-| 22 | **Shisa-v2.1-qwen3-8B** (Q4_K_M) | 61.9 | 65.0 | 58.7 | 50.0 | 0.0 | 9.04 | 8.16 | 12 | 0.17 | 5.0 | additions, idioms, omissions |
-| 23 | **Gemma 4 E2B IT** (UD-Q4_K_XL; best of 4 builds) | 60.6 | 59.0 | 62.3 | 61.1 | 0.0 | 8.70 | 8.77 | 18 | 0.11 | 1.9 | idioms, voice, modality |
-| 24 | **Nemotron 3.5 Bolt 74B-A9B 24GB** (IQ2_XXS) | 60.2 | 66.5 | 53.9 | 52.8 | 0.0 | 9.00 | 9.16 | 10 | 0.94 | 20.6 | idioms, voice, modality |
-| 25 | **Inkling 2 Mini** (UD-Q4_K_XL, empty-think) | 60.2 | 63.5 | 56.9 | 58.3 | 0.0 | 8.78 | 9.13 | 15 | 0.66 | 16.8 | idioms, voice, who did what |
-| 26 | **Qwen3.5-4B** (Q4_K_M) | 59.6 | 60.0 | 59.3 | 54.2 | 0.0 | 8.62 | 8.39 | 22 | 0.33 | 3.2 | idioms, voice, omissions |
-| 27 | **Qwen3-4B-Instruct-2507** (Q4_K_M) | 52.5 | 50.5 | 54.5 | 55.6 | 0.0 | 8.26 | 7.90 | 28 | 0.12 | 3.0 | idioms, voice, who did what |
-| 28 | **gpt-oss-20b** (Q4_K_M, effort-low) | 52.2 | 47.0 | 57.5 | 53.5 | 1.6 | 7.81 | 8.26 | 38 | 0.49 | 11.0 | idioms, voice, terms |
-| 29 | **Hy-MT2-1.8B-JP-Manga-v5** (Q4_K_M) | 50.2 | 49.0 | 51.5 | 59.7 | 0.0 | 8.22 | 7.26 | 28 | 0.06 | 1.5 | idioms, additions, voice |
-| 30 | **LFM2.5-24B-A2B** (Q4_K_M, empty-think) | 47.8 | 46.5 | 49.1 | 45.8 | 0.0 | 8.06 | 7.45 | 28 | 0.16 | 14.7 | idioms, voice, who did what |
-| 31 | **Flint 40B-A2.5B** (IQ4_XS, empty-think) | 42.6 | 47.0 | 38.3 | 40.3 | 0.0 | 7.88 | 7.61 | 37 | 0.27 | 21.1 | idioms, who did what, voice |
-| 32 | **NVIDIA-Nemotron-Nano-9B-v2-Japanese** (Q4_K_M) | 42.5 | 60.0 | 25.1 | 27.8 | 0.0 | 8.75 | 8.65 | 12 | 0.74 | 6.3 | idioms, voice, who did what |
-| 33 | **Hy-MT2-1.8B** (Q4_K_M) | 40.1 | 39.0 | 41.3 | 43.1 | 0.0 | 7.99 | 7.35 | 33 | 0.07 | 1.5 | voice, idioms, who did what |
-| 34 | **Qwen3.5-2B** (Q4_K_M) | 39.3 | 32.5 | 46.1 | 40.3 | 0.0 | 7.24 | 6.77 | 51 | 0.13 | 1.6 | idioms, voice, who did what |
-| 35 | **Ling-3.0-tiny** (Q4_K_M) | 38.8 | 34.5 | 43.1 | 38.9 | 0.0 | 7.42 | 6.52 | 52 | 0.16 | 4.9 | idioms, voice, modality |
-| 36 | **LFM2.5-2.6B** (Q4_K_M, empty-think) | 35.1 | 26.5 | 43.7 | 36.1 | 0.0 | 6.76 | 2.65 | 67 | 0.14 | 2.0 | idioms, voice, additions |
-| 37 | **LFM2.5-VL-3B** (Q4_K_M) | 33.2 | 24.5 | 41.9 | 29.2 | 0.0 | 6.71 | 6.19 | 70 | 0.15 | 2.0 | idioms, voice, omissions |
-| 38 | **LFM3-Omni-2B** (Q4_K_M, respond-in-text) | 29.7 | 23.5 | 35.9 | 36.1 | 0.0 | 6.45 | 6.32 | 76 | 0.08 | 1.4 | idioms, voice, who did what |
-| 39 | **LFM3-VL-2B** (Q4_K_M) | 29.6 | 21.5 | 37.7 | 34.7 | 0.0 | 6.22 | 5.32 | 82 | 0.08 | 1.4 | idioms, voice, who did what |
-| 40 | **LFM3-1.7B** (Q4_K_M) | 27.6 | 20.0 | 35.3 | 34.7 | 0.0 | 5.95 | 4.84 | 98 | 0.08 | 1.4 | idioms, voice, who did what |
-| 41 | **LFM2.5-1.2B Instruct** (Q4_K_M) | 21.3 | 18.0 | 24.6 | 25.0 | 0.0 | 5.88 | 5.52 | 100 | 0.04 | 1.1 | idioms, voice, who did what |
-| 42 | **LFM2.5-1.2B-JP-202606** (Q4_K_M) | 18.7 | 23.0 | 14.4 | 26.4 | 0.0 | 6.58 | 5.97 | 77 | 0.17 | 1.1 | idioms, voice, who did what |
-| 43 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
-| 44 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
-| · | **VNTL-Llama3-8B-v2** (Q5_K_M) | — | 74.5 | — | 68.1 | 0.0 | 9.36 | 8.87 | 5 | 0.16 | 5.7 | idioms, voice, omissions |
+| 14 | **VNTL-Llama3-8B-v2** (Q5_K_M) | 73.2 | 74.5 | 71.9 | 68.1 | 0.0 | 9.36 | 8.87 | 5 | 0.16 | 5.7 | idioms, voice, omissions |
+| 15 | **Gemma 4 26B-A4B heretic JP-pruned 72e** (Q4_0) | 73.0 | 66.5 | 79.6 | 59.7 | 0.0 | 8.97 | 7.94 | 10 | 0.26 | 8.8 | voice, idioms, additions |
+| 16 | **Gemma 4 E4B IT** (UD-Q4_K_XL; best of 3 builds) | 72.2 | 75.5 | 68.9 | 68.1 | 0.0 | 9.30 | 9.13 | 7 | 0.17 | 3.5 | idioms, voice, who did what |
+| 17 | **Sugoi-32B-Ultra** (Q4_K_M) | 70.8 | 71.5 | 70.1 | 73.6 | 0.0 | 9.27 | 9.03 | 7 | 0.65 | 19.1 | idioms, voice, additions |
+| 18 | **Ternary-Bonsai-2-27B** (PQ2_0) | 69.8 | 72.0 | 67.7 | 58.3 | 0.0 | 9.18 | 8.87 | 8 | 0.98 | 7.1 | idioms, terms, voice |
+| 19 | **Qwen3-Swallow-32B-RL-v0.2** (Q4_K_M) | 68.2 | 68.0 | 68.3 | 62.5 | 0.0 | 9.10 | 9.06 | 11 | 0.69 | 19.0 | idioms, voice, ambiguity |
+| 20 | **Hy-MT2-7B** (Q4_K_M) | 67.7 | 66.5 | 68.9 | 68.1 | 0.0 | 9.21 | 8.74 | 5 | 0.16 | 5.0 | idioms, voice, terms |
+| 21 | **GLM-4.7-Flash** (Q4_K_M) | 67.3 | 70.0 | 64.7 | 65.3 | 0.0 | 9.05 | 8.90 | 9 | 0.18 | 17.5 | idioms, voice, ambiguity |
+| 22 | **Sugoi-14B-Ultra** (Q4_K_M) | 67.1 | 66.5 | 67.7 | 70.8 | 0.0 | 9.05 | 8.90 | 9 | 0.30 | 8.8 | voice, idioms, additions |
+| 23 | **TranslateGemma 27B IT** (Q4_K_M) | 65.5 | 71.0 | 59.9 | 44.4 | 0.0 | 9.33 | 9.39 | 3 | 0.57 | 16.7 | voice, idioms, omissions |
+| 24 | **TranslateGemma 12B IT** (Q4_K_M) | 64.6 | 67.5 | 61.7 | 47.2 | 0.0 | 9.20 | 8.87 | 6 | 0.30 | 7.8 | voice, idioms, additions |
+| 25 | **Shisa-v2.1-qwen3-8B** (Q4_K_M) | 61.9 | 65.0 | 58.7 | 50.0 | 0.0 | 9.04 | 8.16 | 12 | 0.17 | 5.0 | additions, idioms, omissions |
+| 26 | **Gemma 4 E2B IT** (UD-Q4_K_XL; best of 4 builds) | 60.6 | 59.0 | 62.3 | 61.1 | 0.0 | 8.70 | 8.77 | 18 | 0.11 | 1.9 | idioms, voice, modality |
+| 27 | **Nemotron 3.5 Bolt 74B-A9B 24GB** (IQ2_XXS) | 60.2 | 66.5 | 53.9 | 52.8 | 0.0 | 9.00 | 9.16 | 10 | 0.94 | 20.6 | idioms, voice, modality |
+| 28 | **Inkling 2 Mini** (UD-Q4_K_XL, empty-think) | 60.2 | 63.5 | 56.9 | 58.3 | 0.0 | 8.78 | 9.13 | 15 | 0.66 | 16.8 | idioms, voice, who did what |
+| 29 | **Qwen3.5-4B** (Q4_K_M) | 59.6 | 60.0 | 59.3 | 54.2 | 0.0 | 8.62 | 8.39 | 22 | 0.33 | 3.2 | idioms, voice, omissions |
+| 30 | **Qwen3-4B-Instruct-2507** (Q4_K_M) | 52.5 | 50.5 | 54.5 | 55.6 | 0.0 | 8.26 | 7.90 | 28 | 0.12 | 3.0 | idioms, voice, who did what |
+| 31 | **gpt-oss-20b** (Q4_K_M, effort-low) | 52.2 | 47.0 | 57.5 | 53.5 | 1.6 | 7.81 | 8.26 | 38 | 0.49 | 11.0 | idioms, voice, terms |
+| 32 | **Hy-MT2-1.8B-JP-Manga-v5** (Q4_K_M) | 50.2 | 49.0 | 51.5 | 59.7 | 0.0 | 8.22 | 7.26 | 28 | 0.06 | 1.5 | idioms, additions, voice |
+| 33 | **LFM2.5-24B-A2B** (Q4_K_M, empty-think) | 47.8 | 46.5 | 49.1 | 45.8 | 0.0 | 8.06 | 7.45 | 28 | 0.16 | 14.7 | idioms, voice, who did what |
+| 34 | **Flint 40B-A2.5B** (IQ4_XS, empty-think) | 42.6 | 47.0 | 38.3 | 40.3 | 0.0 | 7.88 | 7.61 | 37 | 0.27 | 21.1 | idioms, who did what, voice |
+| 35 | **NVIDIA-Nemotron-Nano-9B-v2-Japanese** (Q4_K_M) | 42.5 | 60.0 | 25.1 | 27.8 | 0.0 | 8.75 | 8.65 | 12 | 0.74 | 6.3 | idioms, voice, who did what |
+| 36 | **Hy-MT2-1.8B** (Q4_K_M) | 40.1 | 39.0 | 41.3 | 43.1 | 0.0 | 7.99 | 7.35 | 33 | 0.07 | 1.5 | voice, idioms, who did what |
+| 37 | **Qwen3.5-2B** (Q4_K_M) | 39.3 | 32.5 | 46.1 | 40.3 | 0.0 | 7.24 | 6.77 | 51 | 0.13 | 1.6 | idioms, voice, who did what |
+| 38 | **Ling-3.0-tiny** (Q4_K_M) | 38.8 | 34.5 | 43.1 | 38.9 | 0.0 | 7.42 | 6.52 | 52 | 0.16 | 4.9 | idioms, voice, modality |
+| 39 | **LFM2.5-2.6B** (Q4_K_M, empty-think) | 35.1 | 26.5 | 43.7 | 36.1 | 0.0 | 6.76 | 2.65 | 67 | 0.14 | 2.0 | idioms, voice, additions |
+| 40 | **LFM2.5-VL-3B** (Q4_K_M) | 33.2 | 24.5 | 41.9 | 29.2 | 0.0 | 6.71 | 6.19 | 70 | 0.15 | 2.0 | idioms, voice, omissions |
+| 41 | **LFM3-Omni-2B** (Q4_K_M, respond-in-text) | 29.7 | 23.5 | 35.9 | 36.1 | 0.0 | 6.45 | 6.32 | 76 | 0.08 | 1.4 | idioms, voice, who did what |
+| 42 | **LFM3-VL-2B** (Q4_K_M) | 29.6 | 21.5 | 37.7 | 34.7 | 0.0 | 6.22 | 5.32 | 82 | 0.08 | 1.4 | idioms, voice, who did what |
+| 43 | **LFM3-1.7B** (Q4_K_M) | 27.6 | 20.0 | 35.3 | 34.7 | 0.0 | 5.95 | 4.84 | 98 | 0.08 | 1.4 | idioms, voice, who did what |
+| 44 | **LFM2.5-1.2B Instruct** (Q4_K_M) | 21.3 | 18.0 | 24.6 | 25.0 | 0.0 | 5.88 | 5.52 | 100 | 0.04 | 1.1 | idioms, voice, who did what |
+| 45 | **LFM2.5-1.2B-JP-202606** (Q4_K_M) | 18.7 | 23.0 | 14.4 | 26.4 | 0.0 | 6.58 | 5.97 | 77 | 0.17 | 1.1 | idioms, voice, who did what |
+| 46 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
+| 47 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
 | · | **Phi-4 14B** (Q4_K_M) | — | 73.5 | — | 63.9 | 0.0 | 9.18 | 8.94 | 8 | 0.38 | 9.0 | voice, idioms, omissions |
-| · | **Sugoi-32B-Ultra** (Q4_K_M) | — | 71.5 | — | 73.6 | 0.0 | 9.27 | 9.03 | 7 | 0.65 | 19.1 | idioms, voice, additions |
-| · | **GLM-4.7-Flash** (Q4_K_M) | — | 70.0 | — | 65.3 | 0.0 | 9.05 | 8.90 | 9 | 0.18 | 17.5 | idioms, voice, ambiguity |
 | · | **Qwen3.5-9B** (Q4_K_M) | — | 67.5 | — | 47.2 | 0.0 | 8.84 | 9.06 | 19 | 0.37 | 5.5 | idioms, voice, who did what |
 | · | **CAT-Translate-7B** (Q4_K_M) | — | 65.5 | — | 65.3 | 0.0 | 9.00 | 8.87 | 9 | 0.14 | 4.8 | idioms, voice, who did what |
 | · | **Qwen2.5-14B-Instruct** (Q4_K_M) | — | 65.5 | — | 66.7 | 0.0 | 9.02 | 8.81 | 9 | 0.31 | 8.8 | idioms, voice, omissions |
@@ -114,11 +114,14 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | Hy-MT2-30B-A3B (Q4_K_M) | 85% | 65% | 80% | 95% | 100% | 85% | 95% | 95% | 90% | 90% |
 | Qwen3.6-35B-A3B (Q4_K_M) | 60% | 70% | 80% | 95% | 95% | 90% | 90% | 80% | 80% | 95% |
 | Ornith-1.5-35B-A3B (Q4_K_M) | 65% | 65% | 85% | 100% | 85% | 95% | 75% | 85% | 90% | 100% |
+| VNTL-Llama3-8B-v2 (Q5_K_M) | 60% | 60% | 85% | 90% | 90% | 85% | 85% | 80% | 90% | 90% |
 | Gemma 4 26B-A4B heretic JP-pruned 72e (Q4_0) | 60% | 65% | 50% | 80% | 85% | 80% | 80% | 80% | 80% | 80% |
 | Gemma 4 E4B IT (UD-Q4_K_XL) | 60% | 70% | 75% | 90% | 90% | 85% | 85% | 80% | 90% | 90% |
+| Sugoi-32B-Ultra (Q4_K_M) | 40% | 75% | 85% | 80% | 100% | 85% | 85% | 75% | 80% | 90% |
 | Ternary-Bonsai-2-27B (PQ2_0) | 50% | 80% | 80% | 85% | 80% | 90% | 85% | 65% | 85% | 80% |
 | Qwen3-Swallow-32B-RL-v0.2 (Q4_K_M) | 50% | 70% | 70% | 85% | 85% | 85% | 80% | 55% | 85% | 85% |
 | Hy-MT2-7B (Q4_K_M) | 55% | 70% | 85% | 85% | 95% | 85% | 85% | 70% | 85% | 95% |
+| GLM-4.7-Flash (Q4_K_M) | 50% | 65% | 80% | 90% | 75% | 85% | 95% | 60% | 80% | 85% |
 | Sugoi-14B-Ultra (Q4_K_M) | 55% | 65% | 65% | 90% | 85% | 80% | 75% | 85% | 70% | 85% |
 | TranslateGemma 27B IT (Q4_K_M) | 65% | 65% | 75% | 90% | 85% | 85% | 80% | 85% | 85% | 90% |
 | TranslateGemma 12B IT (Q4_K_M) | 55% | 60% | 60% | 100% | 80% | 75% | 80% | 70% | 95% | 85% |
@@ -145,10 +148,7 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | LFM2.5-1.2B-JP-202606 (Q4_K_M) | 5% | 20% | 25% | 50% | 35% | 25% | 60% | 10% | 50% | 35% |
 | Qwen3.5-0.8B (Q4_K_M) | 0% | 20% | 5% | 30% | 5% | 15% | 25% | 10% | 40% | 25% |
 | Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
-| VNTL-Llama3-8B-v2 (Q5_K_M) | 60% | 60% | 85% | 90% | 90% | 85% | 85% | 80% | 90% | 90% |
 | Phi-4 14B (Q4_K_M) | 50% | 65% | 90% | 80% | 90% | 80% | 85% | 60% | 85% | 95% |
-| Sugoi-32B-Ultra (Q4_K_M) | 40% | 75% | 85% | 80% | 100% | 85% | 85% | 75% | 80% | 90% |
-| GLM-4.7-Flash (Q4_K_M) | 50% | 65% | 80% | 90% | 75% | 85% | 95% | 60% | 80% | 85% |
 | Qwen3.5-9B (Q4_K_M) | 50% | 65% | 55% | 80% | 90% | 75% | 75% | 60% | 85% | 85% |
 | CAT-Translate-7B (Q4_K_M) | 50% | 70% | 65% | 80% | 80% | 90% | 75% | 60% | 80% | 75% |
 | Qwen2.5-14B-Instruct (Q4_K_M) | 60% | 65% | 65% | 70% | 80% | 85% | 85% | 60% | 85% | 85% |
@@ -183,11 +183,14 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | Hy-MT2-30B-A3B (Q4_K_M) | 0 | 0 | 0 | 0 |
 | Qwen3.6-35B-A3B (Q4_K_M) | 0 | 0 | 0 | 2 |
 | Ornith-1.5-35B-A3B (Q4_K_M) | 0 | 0 | 0 | 9 |
+| VNTL-Llama3-8B-v2 (Q5_K_M) | 0 | 0 | 0 | 0 |
 | Gemma 4 26B-A4B heretic JP-pruned 72e (Q4_0) | 0 | 0 | 0 | 1 |
 | Gemma 4 E4B IT (UD-Q4_K_XL) | 0 | 0 | 0 | 0 |
+| Sugoi-32B-Ultra (Q4_K_M) | 0 | 0 | 0 | 1 |
 | Ternary-Bonsai-2-27B (PQ2_0) | 0 | 0 | 0 | 1 |
 | Qwen3-Swallow-32B-RL-v0.2 (Q4_K_M) | 0 | 0 | 0 | 0 |
 | Hy-MT2-7B (Q4_K_M) | 0 | 0 | 0 | 0 |
+| GLM-4.7-Flash (Q4_K_M) | 0 | 0 | 0 | 3 |
 | Sugoi-14B-Ultra (Q4_K_M) | 0 | 0 | 1 | 0 |
 | TranslateGemma 27B IT (Q4_K_M) | 0 | 0 | 0 | 0 |
 | TranslateGemma 12B IT (Q4_K_M) | 0 | 0 | 0 | 1 |
@@ -214,10 +217,7 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | LFM2.5-1.2B-JP-202606 (Q4_K_M) | 0 | 0 | 0 | 6 |
 | Qwen3.5-0.8B (Q4_K_M) | 0 | 10 | 0 | 0 |
 | Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
-| VNTL-Llama3-8B-v2 (Q5_K_M) | 0 | 0 | 0 | 0 |
 | Phi-4 14B (Q4_K_M) | 0 | 0 | 0 | 0 |
-| Sugoi-32B-Ultra (Q4_K_M) | 0 | 0 | 0 | 1 |
-| GLM-4.7-Flash (Q4_K_M) | 0 | 0 | 0 | 3 |
 | Qwen3.5-9B (Q4_K_M) | 0 | 0 | 0 | 0 |
 | CAT-Translate-7B (Q4_K_M) | 0 | 0 | 0 | 1 |
 | Qwen2.5-14B-Instruct (Q4_K_M) | 0 | 0 | 0 | 0 |
