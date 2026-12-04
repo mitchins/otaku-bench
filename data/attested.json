@@ -3630,6 +3630,66 @@
     484220320
    ],
    "quant_sha256": "9acfc1e001311f34b4252001b626f2e466d592a42065f66571bff3790d4e1b14"
+  },
+  {
+   "rank": 74,
+   "model": "Qwen4-35B-A3B",
+   "family": "Qwen",
+   "total_params_b": 35,
+   "active_params_b": 3,
+   "quant_repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "preferred_quant": "UD-Q4_K_M",
+   "original_repo": "Qwen/Qwen4-35B-A3B",
+   "inclusion_reason": "Qwen4 generation (released 2026-12-03): successor to Qwen3.6-35B-A3B (rank 03), same 35B-A3B MoE class; hybrid linear/sparse attention plus a per-layer n-gram embedding table (engram)",
+   "tier": "A",
+   "special_notes": "needs llama.cpp master ≥ 59b716523 (qwen4exp arch #33626): run with ~/llama.cpp-qwen4. Two-file quant: file 1 (23.66 GB, experts + attention) goes on the GPU, file 2 is the 11.52 GB IQ4_NL per-layer n-gram table (per_layer_token_embd), kept in system RAM with -ot per_layer_token_embd=CPU; quant_size_gb counts file 1 only (the VRAM need). UD-Q4_K_XL file 1 is 24.72 GB and does not fit a 3090; UD-Q4_K_S (22.66 GB) is the fallback. Weights cached on /data (HF_HUB_CACHE=/data/hf-cache), root disk too small. enable_thinking=False is the documented equivalent of reasoning_effort=off.",
+   "lineage": null,
+   "quant_publisher": "unsloth",
+   "gguf_repo_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "original_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "repro_status": "HUB_QUANT_ATTESTED",
+   "quant_file": [
+    "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+    "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf"
+   ],
+   "quant_size_gb": 23.66,
+   "exact_file_url": null,
+   "listed_file_name": null,
+   "listed_size_gb": null,
+   "listed_source_url": null,
+   "web_spotchecked": null,
+   "model_repo_sha": "baa46a43ed24a6d0a8f058087cab2cae7f4e84cd",
+   "selected_quant_policy": null,
+   "deck_default_candidate": null,
+   "deck_note": null,
+   "small_model_high_quant_challenger": null,
+   "runtime_validated": null,
+   "translation_quality_measured": null,
+   "eligibility_lane": null,
+   "eligibility_evidence_url": null,
+   "prompt_style": "chat",
+   "canary_required": null,
+   "repo_declared_parents": null,
+   "lineage_attestation": null,
+   "repository_downloads_30d": null,
+   "selected_quant": "UD-Q4_K_M",
+   "non_default_fallback": null,
+   "quant_files_count": 2,
+   "hf_paths": [
+    "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+    "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf"
+   ],
+   "file_sizes_bytes": [
+    23664328800,
+    11520258240
+   ],
+   "quant_sha256": [
+    "e726deb276e49404c7f4c9f9b095755f658504fc7a2debd81c23f50be45f7d76",
+    "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+   ],
+   "base_repo": "Qwen/Qwen4-35B-A3B",
+   "license": "apache-2.0",
+   "developer": "Qwen (Alibaba)"
   }
  ],
  "notes": "Exactly 50. Original adaptation-base controls restored. Prioritization ≠ proven performance. Pinned GGUF attestation before trusted run.",

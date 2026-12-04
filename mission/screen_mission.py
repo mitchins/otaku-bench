@@ -469,7 +469,8 @@ def run_model(row: dict, args, caps: dict, out_dir: Path, summary_path: Path) ->
             append_jsonl(mdir / 'canary.jsonl', rec)
             canary_ok += bool(rec['translation'] and not rec['error'])
             first_err = first_err or rec['error']
-        if canary_ok < len(CANARY_INDICES):
+        result['canary_ok'] = canary_ok
+        if canary_ok < min(args.canary_min, len(CANARY_INDICES)):
             return finish('CANARY_FAILED', canary_ok=canary_ok, reason=first_err)
         common['canary_passed'] = True
         if args.slices:  # latency is already measured by the screen run
@@ -579,6 +580,9 @@ def main() -> int:
     p.add_argument('--disk-reserve-gb', type=float, default=10)
     p.add_argument('--quality-even-if-slow', action='store_true', help='run quality arms even after a latency FAIL')
     p.add_argument('--strict', action='store_true', help='skip models without a pinned, resolved GGUF')
+    p.add_argument('--canary-min', type=int, default=len(CANARY_INDICES),
+                   help='canary lines (of 5) that must translate; lower it only after checking the failure is a rare per-line '
+                        'slip, not a broken setup (Qwen4: 1/250 lines reasons in the visible reply under the official off prompt)')
     p.add_argument('--prune', action='store_true', help='delete each GGUF from the HF cache after its run')
     p.add_argument('--redo', action='store_true', help='rerun models already marked COMPLETE/terminal')
     p.add_argument('--output-dir', type=Path, default=ROOT / 'results/screen')
