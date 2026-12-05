@@ -60,6 +60,7 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 54 | **LFM2.5-1.2B-JP-202606** (Q4_K_M) | 18.7 | 23.0 | 14.4 | 26.4 | 0.0 | 6.58 | 5.97 | 77 | 0.17 | 1.1 | idioms, voice, who did what |
 | 55 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
 | 56 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
+| · | **Qwen4-35B-A3B** (UD-Q4_K_M) | — | 78.5 | — | 61.1 | 0.0 | 9.51 | 9.35 | 4 | 0.40 | 21.7 | additions, idioms, ambiguity |
 | · | **Shisa-v2.1-llama3.2-3B** (Q4_K_M) | — | 44.5 | — | 40.3 | 0.0 | 8.01 | 8.19 | 30 | 0.09 | 2.5 | idioms, additions, voice |
 | · | **CAT-Translate-0.8B** (Q4_K_M) | — | 42.0 | — | 53.5 | 1.6 | 7.71 | 4.90 | 38 | 0.04 | 0.9 | omissions, idioms, voice |
 | · | **HY-MT1.5-1.8B** (Q4_K_M) | — | 42.0 | — | 23.6 | 0.0 | 8.01 | 7.42 | 33 | 0.09 | 1.5 | voice, idioms, additions |
@@ -157,6 +158,7 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | LFM2.5-1.2B-JP-202606 (Q4_K_M) | 5% | 20% | 25% | 50% | 35% | 25% | 60% | 10% | 50% | 35% |
 | Qwen3.5-0.8B (Q4_K_M) | 0% | 20% | 5% | 30% | 5% | 15% | 25% | 10% | 40% | 25% |
 | Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
+| Qwen4-35B-A3B (UD-Q4_K_M) | 80% | 70% | 90% | 85% | 100% | 90% | 85% | 85% | 80% | 100% |
 | Shisa-v2.1-llama3.2-3B (Q4_K_M) | 25% | 20% | 35% | 50% | 55% | 70% | 75% | 60% | 65% | 70% |
 | CAT-Translate-0.8B (Q4_K_M) | 5% | 40% | 40% | 60% | 40% | 50% | 75% | 35% | 70% | 50% |
 | HY-MT1.5-1.8B (Q4_K_M) | 35% | 45% | 45% | 60% | 50% | 35% | 75% | 25% | 55% | 80% |
@@ -226,6 +228,7 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | LFM2.5-1.2B-JP-202606 (Q4_K_M) | 0 | 0 | 0 | 6 |
 | Qwen3.5-0.8B (Q4_K_M) | 0 | 10 | 0 | 0 |
 | Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
+| Qwen4-35B-A3B (UD-Q4_K_M) | 0 | 0 | 0 | 2 |
 | Shisa-v2.1-llama3.2-3B (Q4_K_M) | 0 | 0 | 9 | 26 |
 | CAT-Translate-0.8B (Q4_K_M) | 0 | 0 | 0 | 0 |
 | HY-MT1.5-1.8B (Q4_K_M) | 0 | 0 | 0 | 0 |
