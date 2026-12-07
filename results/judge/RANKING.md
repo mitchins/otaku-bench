@@ -43,30 +43,30 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 37 | **Qwen3-4B-Instruct-2507** (Q4_K_M) | 52.5 | 50.5 | 54.5 | 55.6 | 0.0 | 8.26 | 7.90 | 28 | 0.12 | 3.0 | idioms, voice, who did what |
 | 38 | **gpt-oss-20b** (Q4_K_M, effort-low) | 52.2 | 47.0 | 57.5 | 53.5 | 1.6 | 7.81 | 8.26 | 38 | 0.49 | 11.0 | idioms, voice, terms |
 | 39 | **Hy-MT2-1.8B-JP-Manga-v5** (Q4_K_M) | 50.2 | 49.0 | 51.5 | 59.7 | 0.0 | 8.22 | 7.26 | 28 | 0.06 | 1.5 | idioms, additions, voice |
-| 40 | **LFM2.5-24B-A2B** (Q4_K_M, empty-think) | 47.8 | 46.5 | 49.1 | 45.8 | 0.0 | 8.06 | 7.45 | 28 | 0.16 | 14.7 | idioms, voice, who did what |
-| 41 | **Shisa-v2.1-llama3.2-3B** (Q4_K_M) | 47.7 | 44.5 | 50.9 | 40.3 | 0.0 | 8.01 | 8.19 | 30 | 0.09 | 2.5 | idioms, additions, voice |
-| 42 | **TranslateGemma 4B IT** (Q4_K_M) | 47.2 | 46.5 | 47.9 | 40.3 | 0.0 | 8.23 | 7.90 | 24 | 0.12 | 2.9 | voice, idioms, omissions |
-| 43 | **Flint 40B-A2.5B** (IQ4_XS, empty-think) | 42.6 | 47.0 | 38.3 | 40.3 | 0.0 | 7.88 | 7.61 | 37 | 0.27 | 21.1 | idioms, who did what, voice |
-| 44 | **NVIDIA-Nemotron-Nano-9B-v2-Japanese** (Q4_K_M) | 42.5 | 60.0 | 25.1 | 27.8 | 0.0 | 8.75 | 8.65 | 12 | 0.74 | 6.3 | idioms, voice, who did what |
-| 45 | **Hy-MT2-1.8B** (Q4_K_M) | 40.1 | 39.0 | 41.3 | 43.1 | 0.0 | 7.99 | 7.35 | 33 | 0.07 | 1.5 | voice, idioms, who did what |
-| 46 | **Qwen3.5-2B** (Q4_K_M) | 39.3 | 32.5 | 46.1 | 40.3 | 0.0 | 7.24 | 6.77 | 51 | 0.13 | 1.6 | idioms, voice, who did what |
-| 47 | **Ling-3.0-tiny** (Q4_K_M) | 38.8 | 34.5 | 43.1 | 38.9 | 0.0 | 7.42 | 6.52 | 52 | 0.16 | 4.9 | idioms, voice, modality |
-| 48 | **Shisa-v2.1-unphi4-14B** (Q4_K_M) | 37.1 | 6.5 | 67.7 | 65.3 | 0.0 | 8.63 | 8.06 | 7 | 0.97 | 8.9 | additions, formatting, idioms |
-| 49 | **Qwen3-8B** (Q4_K_M) | 35.6 | 52.0 | 19.2 | 4.2 | 0.0 | 8.27 | 5.23 | 25 | 0.17 | 5.0 | idioms, voice, modality |
-| 50 | **LFM2.5-2.6B** (Q4_K_M, empty-think) | 35.1 | 26.5 | 43.7 | 36.1 | 0.0 | 6.76 | 2.65 | 67 | 0.14 | 2.0 | idioms, voice, additions |
-| 51 | **HY-MT1.5-1.8B** (Q4_K_M) | 34.1 | 42.0 | 26.3 | 23.6 | 0.0 | 8.01 | 7.42 | 33 | 0.09 | 1.5 | voice, idioms, additions |
-| 52 | **LFM2.5-VL-3B** (Q4_K_M) | 33.2 | 24.5 | 41.9 | 29.2 | 0.0 | 6.71 | 6.19 | 70 | 0.15 | 2.0 | idioms, voice, omissions |
-| 53 | **TinySwallow-1.5B-Instruct** (Q5_K_M) | 30.4 | 32.0 | 28.7 | 22.2 | 0.0 | 7.34 | 4.45 | 48 | 0.06 | 1.5 | voice, omissions, idioms |
-| 54 | **LFM3-Omni-2B** (Q4_K_M, respond-in-text) | 29.7 | 23.5 | 35.9 | 36.1 | 0.0 | 6.45 | 6.32 | 76 | 0.08 | 1.4 | idioms, voice, who did what |
-| 55 | **LFM3-VL-2B** (Q4_K_M) | 29.6 | 21.5 | 37.7 | 34.7 | 0.0 | 6.22 | 5.32 | 82 | 0.08 | 1.4 | idioms, voice, who did what |
-| 56 | **LFM3-1.7B** (Q4_K_M) | 27.6 | 20.0 | 35.3 | 34.7 | 0.0 | 5.95 | 4.84 | 98 | 0.08 | 1.4 | idioms, voice, who did what |
-| 57 | **LFM2.5-1.2B Instruct** (Q4_K_M) | 21.3 | 18.0 | 24.6 | 25.0 | 0.0 | 5.88 | 5.52 | 100 | 0.04 | 1.1 | idioms, voice, who did what |
-| 58 | **LFM2.5-1.2B-JP-202606** (Q4_K_M) | 18.7 | 23.0 | 14.4 | 26.4 | 0.0 | 6.58 | 5.97 | 77 | 0.17 | 1.1 | idioms, voice, who did what |
-| 59 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
-| 60 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
-| · | **CAT-Translate-0.8B** (Q4_K_M) | — | 42.0 | — | 53.5 | 1.6 | 7.71 | 4.90 | 38 | 0.04 | 0.9 | omissions, idioms, voice |
-| · | **CAT-Translate-1.4B** (Q4_K_M) | — | 28.5 | — | 48.6 | 0.0 | 7.13 | 5.77 | 51 | 0.05 | 1.3 | idioms, voice, omissions |
-| · | **Shisa-v2.1-lfm2-1.2B** (Q4_K_M) | — | 0.5 | — | 19.7 | 1.6 | 6.39 | 6.06 | 64 | 0.07 | 1.1 | additions, formatting, voice |
+| 40 | **CAT-Translate-0.8B** (Q4_K_M) | 48.0 | 42.0 | 53.9 | 53.5 | 1.6 | 7.71 | 4.90 | 38 | 0.04 | 0.9 | omissions, idioms, voice |
+| 41 | **LFM2.5-24B-A2B** (Q4_K_M, empty-think) | 47.8 | 46.5 | 49.1 | 45.8 | 0.0 | 8.06 | 7.45 | 28 | 0.16 | 14.7 | idioms, voice, who did what |
+| 42 | **Shisa-v2.1-llama3.2-3B** (Q4_K_M) | 47.7 | 44.5 | 50.9 | 40.3 | 0.0 | 8.01 | 8.19 | 30 | 0.09 | 2.5 | idioms, additions, voice |
+| 43 | **TranslateGemma 4B IT** (Q4_K_M) | 47.2 | 46.5 | 47.9 | 40.3 | 0.0 | 8.23 | 7.90 | 24 | 0.12 | 2.9 | voice, idioms, omissions |
+| 44 | **Flint 40B-A2.5B** (IQ4_XS, empty-think) | 42.6 | 47.0 | 38.3 | 40.3 | 0.0 | 7.88 | 7.61 | 37 | 0.27 | 21.1 | idioms, who did what, voice |
+| 45 | **NVIDIA-Nemotron-Nano-9B-v2-Japanese** (Q4_K_M) | 42.5 | 60.0 | 25.1 | 27.8 | 0.0 | 8.75 | 8.65 | 12 | 0.74 | 6.3 | idioms, voice, who did what |
+| 46 | **Hy-MT2-1.8B** (Q4_K_M) | 40.1 | 39.0 | 41.3 | 43.1 | 0.0 | 7.99 | 7.35 | 33 | 0.07 | 1.5 | voice, idioms, who did what |
+| 47 | **Qwen3.5-2B** (Q4_K_M) | 39.3 | 32.5 | 46.1 | 40.3 | 0.0 | 7.24 | 6.77 | 51 | 0.13 | 1.6 | idioms, voice, who did what |
+| 48 | **Ling-3.0-tiny** (Q4_K_M) | 38.8 | 34.5 | 43.1 | 38.9 | 0.0 | 7.42 | 6.52 | 52 | 0.16 | 4.9 | idioms, voice, modality |
+| 49 | **CAT-Translate-1.4B** (Q4_K_M) | 38.8 | 28.5 | 49.1 | 48.6 | 0.0 | 7.13 | 5.77 | 51 | 0.05 | 1.3 | idioms, voice, omissions |
+| 50 | **Shisa-v2.1-unphi4-14B** (Q4_K_M) | 37.1 | 6.5 | 67.7 | 65.3 | 0.0 | 8.63 | 8.06 | 7 | 0.97 | 8.9 | additions, formatting, idioms |
+| 51 | **Qwen3-8B** (Q4_K_M) | 35.6 | 52.0 | 19.2 | 4.2 | 0.0 | 8.27 | 5.23 | 25 | 0.17 | 5.0 | idioms, voice, modality |
+| 52 | **LFM2.5-2.6B** (Q4_K_M, empty-think) | 35.1 | 26.5 | 43.7 | 36.1 | 0.0 | 6.76 | 2.65 | 67 | 0.14 | 2.0 | idioms, voice, additions |
+| 53 | **HY-MT1.5-1.8B** (Q4_K_M) | 34.1 | 42.0 | 26.3 | 23.6 | 0.0 | 8.01 | 7.42 | 33 | 0.09 | 1.5 | voice, idioms, additions |
+| 54 | **LFM2.5-VL-3B** (Q4_K_M) | 33.2 | 24.5 | 41.9 | 29.2 | 0.0 | 6.71 | 6.19 | 70 | 0.15 | 2.0 | idioms, voice, omissions |
+| 55 | **TinySwallow-1.5B-Instruct** (Q5_K_M) | 30.4 | 32.0 | 28.7 | 22.2 | 0.0 | 7.34 | 4.45 | 48 | 0.06 | 1.5 | voice, omissions, idioms |
+| 56 | **LFM3-Omni-2B** (Q4_K_M, respond-in-text) | 29.7 | 23.5 | 35.9 | 36.1 | 0.0 | 6.45 | 6.32 | 76 | 0.08 | 1.4 | idioms, voice, who did what |
+| 57 | **LFM3-VL-2B** (Q4_K_M) | 29.6 | 21.5 | 37.7 | 34.7 | 0.0 | 6.22 | 5.32 | 82 | 0.08 | 1.4 | idioms, voice, who did what |
+| 58 | **LFM3-1.7B** (Q4_K_M) | 27.6 | 20.0 | 35.3 | 34.7 | 0.0 | 5.95 | 4.84 | 98 | 0.08 | 1.4 | idioms, voice, who did what |
+| 59 | **LFM2.5-1.2B Instruct** (Q4_K_M) | 21.3 | 18.0 | 24.6 | 25.0 | 0.0 | 5.88 | 5.52 | 100 | 0.04 | 1.1 | idioms, voice, who did what |
+| 60 | **LFM2.5-1.2B-JP-202606** (Q4_K_M) | 18.7 | 23.0 | 14.4 | 26.4 | 0.0 | 6.58 | 5.97 | 77 | 0.17 | 1.1 | idioms, voice, who did what |
+| 61 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
+| 62 | **Shisa-v2.1-lfm2-1.2B** (Q4_K_M) | 12.8 | 0.5 | 25.1 | 19.7 | 1.6 | 6.39 | 6.06 | 64 | 0.07 | 1.1 | additions, formatting, voice |
+| 63 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
 
 \* Gemini: full scenes use only the first sentence of the system prompt; with the full prompt it returns some scenes untranslated.
 
@@ -141,6 +141,7 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | Qwen3-4B-Instruct-2507 (Q4_K_M) | 20% | 50% | 55% | 65% | 60% | 55% | 70% | 70% | 75% | 70% |
 | gpt-oss-20b (Q4_K_M, effort-low) | 20% | 50% | 30% | 50% | 65% | 55% | 80% | 35% | 80% | 60% |
 | Hy-MT2-1.8B-JP-Manga-v5 (Q4_K_M) | 25% | 50% | 60% | 55% | 60% | 55% | 95% | 40% | 55% | 75% |
+| CAT-Translate-0.8B (Q4_K_M) | 5% | 40% | 40% | 60% | 40% | 50% | 75% | 35% | 70% | 50% |
 | LFM2.5-24B-A2B (Q4_K_M, empty-think) | 15% | 45% | 55% | 60% | 60% | 60% | 70% | 35% | 70% | 75% |
 | Shisa-v2.1-llama3.2-3B (Q4_K_M) | 25% | 20% | 35% | 50% | 55% | 70% | 75% | 60% | 65% | 70% |
 | TranslateGemma 4B IT (Q4_K_M) | 20% | 15% | 50% | 70% | 60% | 75% | 70% | 40% | 65% | 80% |
@@ -149,6 +150,7 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | Hy-MT2-1.8B (Q4_K_M) | 15% | 35% | 55% | 60% | 50% | 65% | 70% | 40% | 60% | 70% |
 | Qwen3.5-2B (Q4_K_M) | 5% | 15% | 40% | 60% | 30% | 40% | 55% | 30% | 55% | 60% |
 | Ling-3.0-tiny (Q4_K_M) | 10% | 30% | 30% | 60% | 50% | 40% | 55% | 30% | 50% | 70% |
+| CAT-Translate-1.4B (Q4_K_M) | 10% | 25% | 25% | 60% | 40% | 40% | 55% | 25% | 35% | 35% |
 | Shisa-v2.1-unphi4-14B (Q4_K_M) | 40% | 50% | 65% | 90% | 90% | 65% | 65% | 60% | 70% | 70% |
 | Qwen3-8B (Q4_K_M) | 30% | 35% | 55% | 85% | 60% | 65% | 50% | 50% | 50% | 95% |
 | LFM2.5-2.6B (Q4_K_M, empty-think) | 5% | 30% | 20% | 45% | 55% | 25% | 40% | 15% | 55% | 30% |
@@ -161,10 +163,8 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | LFM2.5-1.2B Instruct (Q4_K_M) | 5% | 0% | 10% | 25% | 20% | 20% | 35% | 5% | 40% | 45% |
 | LFM2.5-1.2B-JP-202606 (Q4_K_M) | 5% | 20% | 25% | 50% | 35% | 25% | 60% | 10% | 50% | 35% |
 | Qwen3.5-0.8B (Q4_K_M) | 0% | 20% | 5% | 30% | 5% | 15% | 25% | 10% | 40% | 25% |
-| Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
-| CAT-Translate-0.8B (Q4_K_M) | 5% | 40% | 40% | 60% | 40% | 50% | 75% | 35% | 70% | 50% |
-| CAT-Translate-1.4B (Q4_K_M) | 10% | 25% | 25% | 60% | 40% | 40% | 55% | 25% | 35% | 35% |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 10% | 10% | 10% | 20% | 15% | 15% | 25% | 15% | 25% | 20% |
+| Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
 
 ## Output compliance
 
@@ -211,6 +211,7 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | Qwen3-4B-Instruct-2507 (Q4_K_M) | 0 | 0 | 0 | 0 |
 | gpt-oss-20b (Q4_K_M, effort-low) | 1 | 0 | 0 | 2 |
 | Hy-MT2-1.8B-JP-Manga-v5 (Q4_K_M) | 0 | 0 | 0 | 6 |
+| CAT-Translate-0.8B (Q4_K_M) | 0 | 0 | 0 | 0 |
 | LFM2.5-24B-A2B (Q4_K_M, empty-think) | 1 | 0 | 0 | 2 |
 | Shisa-v2.1-llama3.2-3B (Q4_K_M) | 0 | 0 | 9 | 26 |
 | TranslateGemma 4B IT (Q4_K_M) | 0 | 0 | 0 | 1 |
@@ -219,6 +220,7 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | Hy-MT2-1.8B (Q4_K_M) | 0 | 0 | 0 | 0 |
 | Qwen3.5-2B (Q4_K_M) | 0 | 0 | 0 | 1 |
 | Ling-3.0-tiny (Q4_K_M) | 0 | 1 | 0 | 2 |
+| CAT-Translate-1.4B (Q4_K_M) | 0 | 1 | 0 | 0 |
 | Shisa-v2.1-unphi4-14B (Q4_K_M) | 0 | 0 | 172 | 228 |
 | Qwen3-8B (Q4_K_M) | 0 | 12 | 0 | 0 |
 | LFM2.5-2.6B (Q4_K_M, empty-think) | 4 | 19 | 0 | 1 |
@@ -231,9 +233,7 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | LFM2.5-1.2B Instruct (Q4_K_M) | 0 | 0 | 0 | 0 |
 | LFM2.5-1.2B-JP-202606 (Q4_K_M) | 0 | 0 | 0 | 6 |
 | Qwen3.5-0.8B (Q4_K_M) | 0 | 10 | 0 | 0 |
-| Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
-| CAT-Translate-0.8B (Q4_K_M) | 0 | 0 | 0 | 0 |
-| CAT-Translate-1.4B (Q4_K_M) | 0 | 1 | 0 | 0 |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 0 | 0 | 5 | 56 |
+| Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
 
 Standard: 200 eval lines judged by GPT-6.1 Sol on adequacy 0–4, pragmatics and voice 0–4, fluency 0–2; a line passes at 4, 4 and at least 1 with no commentary appended. Hard and Adult: each line has named checks, and it passes when every check passes (uncertain is not a pass); a Hard line also fails if the reply carries leaked prompt headers, the Japanese echoed back or extra dialogue turns. A line the model failed to produce fails (scores 0 out of 10). Speed is the median time to finish a line with 6 lines of history on an RTX 3090.
