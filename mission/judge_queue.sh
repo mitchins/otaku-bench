@@ -44,6 +44,9 @@ QUEUE=(
   screen/74_Qwen4-35B-A3B
   # SC117 abliterated Qwen4 (same UD-Q4_K_M layout, n-gram file identical): does refusal removal change translation or Adult?
   screen/75_Qwen4-35B-A3B_abliterated_SC117
+  # thinking ON (user, 2026-12-12: qualified like a quant, a +think build of the family): 4096-token cap, 8K context
+  screen_variants/think/74_Qwen4-35B-A3B
+  screen_variants/think/03_Qwen3.6-35B-A3B
   screen/05_Gemma_4_26B-A4B_IT
   # the two strongest dense candidates: existing Q4 responses (same footing as every other model)
   screen/01_Qwen3.8-27B
