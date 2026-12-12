@@ -42,6 +42,8 @@ QUEUE=(
   # Qwen4-35B-A3B (released 2026-12-03), its successor: unsloth UD-Q4_K_M on ~/llama.cpp-qwen4 (59b716523), n-gram table in RAM
   # (-ot per_layer_token_embd=CPU); official thinking-off prompt; 0.40 s/line; JMB-001 reasons in the visible reply (canary-min 4)
   screen/74_Qwen4-35B-A3B
+  # SC117 abliterated Qwen4 (same UD-Q4_K_M layout, n-gram file identical): does refusal removal change translation or Adult?
+  screen/75_Qwen4-35B-A3B_abliterated_SC117
   screen/05_Gemma_4_26B-A4B_IT
   # the two strongest dense candidates: existing Q4 responses (same footing as every other model)
   screen/01_Qwen3.8-27B

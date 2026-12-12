@@ -69,6 +69,9 @@ VARIANTS = {
     # prefill as '<think></think>' + content, so the content must NOT repeat the tags: '<think>\n</think>' here gave
     # two blocks and made Flint reason in its visible reply on 11/93 scene items (studies/flint_adapter.py).
     'empty-think': {'prefill': '\n'},
+    # Thinking ON (user, 2026-12-12): qualified like a quant, a build of the model's family. Room to reason: 4096-token cap,
+    # 8K context; only the visible reply is translated output (reasoning_content is kept apart). Template default effort.
+    'think': {'max_tokens': 4096, 'ctx': 8192, 'think': True},
     'primed': {'style': {'base_completion': 'base_primed'}},  # base models: closed answer frame + stop
     # Omni models pick the output modality from the system prompt; without this LFM3-Omni answers in interleaved
     # text+speech, and the hidden audio tokens run to the cap mid-sentence. Suffix documented on the model card.
@@ -242,7 +245,7 @@ def build_payload(case: dict, style: str, dataset: str, mode: str) -> tuple[dict
     payload['cache_prompt'] = True
     if 'messages' in payload:
         # Belt and braces with the server flag: templates that support it switch thinking off.
-        payload['chat_template_kwargs'] = {'enable_thinking': False, **VARIANT.get('kwargs', {})}
+        payload['chat_template_kwargs'] = {'enable_thinking': bool(VARIANT.get('think')), **VARIANT.get('kwargs', {})}
         if VARIANT.get('system_replace') and payload['messages'][0]['role'] == 'system':
             payload['messages'][0]['content'] = VARIANT['system_replace']
         if VARIANT.get('system_suffix') and payload['messages'][0]['role'] == 'system':
@@ -430,7 +433,9 @@ def run_model(row: dict, args, caps: dict, out_dir: Path, summary_path: Path) ->
            '-ngl', '99', '-c', str(CTX), '--parallel', '1']
     if caps['jinja'] and style not in COMPLETION_STYLES:
         cmd.append('--jinja')
-    if caps['reasoning']:
+    if VARIANT.get('think'):
+        pass  # thinking arm: leave the server's reasoning default on
+    elif caps['reasoning']:
         cmd += ['--reasoning', 'off']
     elif caps['reasoning_budget']:
         cmd += ['--reasoning-budget', '0']
@@ -592,7 +597,7 @@ def main() -> int:
     p.add_argument('--slice-names', default='', help=f"with --slices: comma list to run instead of all (pilots: {', '.join(PILOT_SLICES)})")
     p.add_argument('extra_server_args', nargs='*', help='after --, extra llama-server flags (e.g. -- -fa on)')
     args = p.parse_args()
-    global PROFILE, MAX_TOKENS
+    global PROFILE, MAX_TOKENS, CTX
     if args.slice_names:
         SLICE_NAMES[:] = [n for n in args.slice_names.split(',') if n]
         if bad := set(SLICE_NAMES) - set(SLICES) - set(PILOT_SLICES):
@@ -603,6 +608,7 @@ def main() -> int:
         VARIANT.update(VARIANTS[args.variant])
         PROFILE = f'{PROFILE}+{args.variant}'
         MAX_TOKENS = VARIANT.get('max_tokens', MAX_TOKENS)
+        CTX = VARIANT.get('ctx', CTX)
         if args.output_dir == ROOT / 'results/screen':
             args.output_dir = ROOT / 'results/screen_variants' / args.variant
 

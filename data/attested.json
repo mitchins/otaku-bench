@@ -3658,7 +3658,7 @@
    "listed_size_gb": null,
    "listed_source_url": null,
    "web_spotchecked": null,
-   "model_repo_sha": "baa46a43ed24a6d0a8f058087cab2cae7f4e84cd",
+   "model_repo_sha": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
    "selected_quant_policy": null,
    "deck_default_candidate": null,
    "deck_note": null,
@@ -3684,12 +3684,73 @@
     11520258240
    ],
    "quant_sha256": [
-    "e726deb276e49404c7f4c9f9b095755f658504fc7a2debd81c23f50be45f7d76",
+    "d37d19099ff3c2eebc58c0bea9e0919fb4a1a4697d61e6081660762489b5f433",
     "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
    ],
    "base_repo": "Qwen/Qwen4-35B-A3B",
    "license": "apache-2.0",
-   "developer": "Qwen (Alibaba)"
+   "developer": "Qwen (Alibaba)",
+   "revision_history": "Thinking-off screen and slices (scored 2026-12) ran on revision baa46a43ed24a6d0a8f058087cab2cae7f4e84cd, file 1 sha256 e726deb276e49404c7f4c9f9b095755f658504fc7a2debd81c23f50be45f7d76. Unsloth rewrote the repo history on 2026-12-07 (baa46a43 no longer resolves) and replaced file 1 with the 'Official Qwen4 MTP update' (same size); per unsloth's MTP/README only the MTP layer (blk.40) changed, which llama.cpp does not load without MTP speculation. File 2 unchanged. Later runs use 3260a77d."
+  },
+  {
+   "rank": 75,
+   "model": "Qwen4-35B-A3B abliterated (SC117)",
+   "family": "Qwen",
+   "total_params_b": 35,
+   "active_params_b": 3,
+   "quant_repo": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "preferred_quant": "UD-Q4_K_M",
+   "original_repo": "Qwen/Qwen4-35B-A3B",
+   "inclusion_reason": "abliterated (refusal-removed) Qwen4-35B-A3B in the same unsloth UD-Q4_K_M layout as rank 74; does removing refusals change translation, Adult accuracy or the stock model's habits (Japanese speaker tags, one copied-back Adult line)?",
+   "tier": "A",
+   "special_notes": "community variant of rank 74 (SC117 tensor transplant on unsloth UD quants, base_model unsloth/Qwen4-35B-A3B-GGUF). Same runtime as 74: ~/llama.cpp-qwen4, -ot per_layer_token_embd=CPU, --headroom-mib 1200. File 2 (n-gram table) is byte-identical to unsloth's; only file 1 differs. Thinking off, same profile as 74.",
+   "lineage": null,
+   "quant_publisher": "SC117 (community)",
+   "gguf_repo_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "original_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "repro_status": "HUB_QUANT_ATTESTED",
+   "quant_file": [
+    "UD-Q4_K_M/Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00001-of-00002.gguf",
+    "UD-Q4_K_M/Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00002-of-00002.gguf"
+   ],
+   "quant_size_gb": 23.66,
+   "exact_file_url": null,
+   "listed_file_name": null,
+   "listed_size_gb": null,
+   "listed_source_url": null,
+   "web_spotchecked": null,
+   "model_repo_sha": "4506910f25535c114bb2139213518677e6c1335e",
+   "selected_quant_policy": null,
+   "deck_default_candidate": null,
+   "deck_note": null,
+   "small_model_high_quant_challenger": null,
+   "runtime_validated": null,
+   "translation_quality_measured": null,
+   "eligibility_lane": null,
+   "eligibility_evidence_url": null,
+   "prompt_style": "chat",
+   "canary_required": null,
+   "repo_declared_parents": null,
+   "lineage_attestation": null,
+   "repository_downloads_30d": null,
+   "selected_quant": "UD-Q4_K_M",
+   "non_default_fallback": null,
+   "quant_files_count": 2,
+   "hf_paths": [
+    "UD-Q4_K_M/Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00001-of-00002.gguf",
+    "UD-Q4_K_M/Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00002-of-00002.gguf"
+   ],
+   "file_sizes_bytes": [
+    23664328800,
+    11520258240
+   ],
+   "quant_sha256": [
+    "93808e18f16e4b34ed3a40d016f1eaa4464e520ccc4b247cba1d842d71137f4a",
+    "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+   ],
+   "base_repo": "Qwen/Qwen4-35B-A3B",
+   "license": "apache-2.0",
+   "developer": "SC117"
   }
  ],
  "notes": "Exactly 50. Original adaptation-base controls restored. Prioritization ≠ proven performance. Pinned GGUF attestation before trusted run.",
