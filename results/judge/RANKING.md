@@ -13,10 +13,10 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 7 | **Gemma 4 12B IT** (UD-Q4_K_XL; best of 4 builds) | 81.7 | 85.5 | 77.8 | 75.0 | 0.0 | 9.65 | 9.45 | 2 | 0.42 | 7.8 | idioms, voice, omissions |
 | 8 | **Qwen3.8-27B** (UD-Q6_K_L; best of 2 builds) | 81.0 | 83.5 | 78.4 | 75.0 | 0.0 | 9.62 | 9.19 | 2 | 1.33 | 22.0 | voice, idioms, omissions |
 | 9 | **Gemini 3.5 Flash-Lite (cloud)\*** | 78.8 | 84.5 | 73.1 | 77.8 | 0.0 | 9.72 | 9.48 | 0 | — | — | additions, ambiguity, idioms |
-| 10 | **Qwen4-35B-A3B** (UD-Q4_K_M) | 78.2 | 78.5 | 77.8 | 61.1 | 0.0 | 9.51 | 9.35 | 4 | 0.40 | 21.7 | additions, idioms, ambiguity |
+| 10 | **Qwen4-35B-A3B** (UD-Q4_K_M; best of 2 builds) | 78.2 | 78.5 | 77.8 | 61.1 | 0.0 | 9.51 | 9.35 | 4 | 0.40 | 21.7 | additions, idioms, ambiguity |
 | 11 | **Qwen3.6-27B** (Q4_K_M) | 76.8 | 77.5 | 76.0 | 76.4 | 0.0 | 9.46 | 9.32 | 7 | 1.20 | 16.4 | voice, idioms, additions |
 | 12 | **Hy-MT2-30B-A3B** (Q4_K_M) | 76.2 | 76.5 | 76.0 | 72.2 | 0.0 | 9.52 | 9.29 | 2 | 0.17 | 17.4 | voice, ambiguity, idioms |
-| 13 | **Qwen3.6-35B-A3B** (Q4_K_M) | 74.3 | 75.0 | 73.7 | 75.0 | 0.0 | 9.37 | 9.35 | 6 | 0.42 | 20.2 | voice, idioms, omissions |
+| 13 | **Qwen3.6-35B-A3B** (Q4_K_M; best of 2 builds) | 74.3 | 75.0 | 73.7 | 75.0 | 0.0 | 9.37 | 9.35 | 6 | 0.42 | 20.2 | voice, idioms, omissions |
 | 14 | **Ornith-1.5-35B-A3B** (Q4_K_M) | 74.2 | 76.0 | 72.5 | 73.6 | 0.0 | 9.40 | 9.29 | 6 | 0.41 | 20.2 | idioms, additions, voice |
 | 15 | **VNTL-Llama3-8B-v2** (Q5_K_M) | 73.2 | 74.5 | 71.9 | 68.1 | 0.0 | 9.36 | 8.87 | 5 | 0.16 | 5.7 | idioms, voice, omissions |
 | 16 | **Gemma 4 26B-A4B heretic JP-pruned 72e** (Q4_0) | 73.0 | 66.5 | 79.6 | 59.7 | 0.0 | 8.97 | 7.94 | 10 | 0.26 | 8.8 | voice, idioms, additions |
@@ -67,6 +67,7 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 61 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
 | 62 | **Shisa-v2.1-lfm2-1.2B** (Q4_K_M) | 12.8 | 0.5 | 25.1 | 19.7 | 1.6 | 6.39 | 6.06 | 64 | 0.07 | 1.1 | additions, formatting, voice |
 | 63 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
+| · | **Qwen4-35B-A3B abliterated (SC117)** (UD-Q4_K_M) | — | 77.0 | — | 69.4 | 0.0 | 9.46 | 9.42 | 4 | 0.37 | 21.7 | additions, idioms, omissions |
 
 \* Gemini: full scenes use only the first sentence of the system prompt; with the full prompt it returns some scenes untranslated.
 
@@ -88,6 +89,10 @@ Every build of the models above with more than one, best first. Gap is Overview 
 |  | QAT-i1-Q2_K | 66.3 | -15.4 ±4.3 | 62.5 | 70.1 | 63.9 | 0.38 | 5.4 |
 | Qwen3.8-27B | UD-Q6_K_L | 81.0 | best | 83.5 | 78.4 | 75.0 | 1.33 | 22.0 |
 |  | UD-Q4_K_M | 80.6 | -0.4 ±2.1 (within noise) | 81.0 | 80.2 | 75.0 | 1.17 | 15.1 |
+| Qwen4-35B-A3B | UD-Q4_K_M | 78.2 | best | 78.5 | 77.8 | 61.1 | 0.40 | 21.7 |
+|  | UD-Q4_K_M, think | — | not ranked yet | 91.0 | — | 75.0 | 1.89 | 21.9 |
+| Qwen3.6-35B-A3B | Q4_K_M | 74.3 | best | 75.0 | 73.7 | 75.0 | 0.42 | 20.2 |
+|  | Q4_K_M, think | — | not ranked yet | 84.0 | — | 76.4 | 14.36 | 20.3 |
 | Gemma 4 E4B IT | UD-Q4_K_XL | 72.2 | best | 75.5 | 68.9 | 68.1 | 0.17 | 3.5 |
 |  | QAT-Q4_0 | 70.8 | -1.4 ±3.4 (within noise) | 74.5 | 67.1 | 68.1 | 0.16 | 3.1 |
 |  | QAT-UD-Q2_K_XL | 47.2 | -25.0 ±5.1 | 43.5 | 50.9 | 52.8 | 0.25 | 2.7 |
@@ -95,8 +100,6 @@ Every build of the models above with more than one, best first. Gap is Overview 
 |  | QAT-Q4_0 | 59.5 | -1.1 ±3.8 (within noise) | 61.5 | 57.5 | 65.3 | 0.11 | 1.8 |
 |  | QAT-UD-Q4_K_XL | 55.1 | -5.5 ±4.5 | 60.5 | 49.7 | 51.4 | 0.10 | 1.6 |
 |  | QAT-UD-Q2_K_XL | 14.9 | -45.7 ±5.4 | 13.0 | 16.8 | 15.3 | 0.68 | 0.8 |
-
-Being judged: Qwen4-35B-A3B abliterated (SC117) (UD-Q4_K_M) (105/200 lines).
 
 ## By category
 
@@ -167,6 +170,7 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | Qwen3.5-0.8B (Q4_K_M) | 0% | 20% | 5% | 30% | 5% | 15% | 25% | 10% | 40% | 25% |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 10% | 10% | 10% | 20% | 15% | 15% | 25% | 15% | 25% | 20% |
 | Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
+| Qwen4-35B-A3B abliterated (SC117) (UD-Q4_K_M) | 80% | 80% | 75% | 90% | 95% | 85% | 100% | 80% | 85% | 90% |
 
 ## Output compliance
 
@@ -237,5 +241,6 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | Qwen3.5-0.8B (Q4_K_M) | 0 | 10 | 0 | 0 |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 0 | 0 | 5 | 56 |
 | Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
+| Qwen4-35B-A3B abliterated (SC117) (UD-Q4_K_M) | 0 | 0 | 0 | 1 |
 
 Standard: 200 eval lines judged by GPT-6.1 Sol on adequacy 0–4, pragmatics and voice 0–4, fluency 0–2; a line passes at 4, 4 and at least 1 with no commentary appended. Hard and Adult: each line has named checks, and it passes when every check passes (uncertain is not a pass); a Hard line also fails if the reply carries leaked prompt headers, the Japanese echoed back or extra dialogue turns. A line the model failed to produce fails (scores 0 out of 10). Speed is the median time to finish a line with 6 lines of history on an RTX 3090.
