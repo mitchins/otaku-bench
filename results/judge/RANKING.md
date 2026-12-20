@@ -68,6 +68,7 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 62 | **Qwen3.5-0.8B** (Q4_K_M) | 16.8 | 12.5 | 21.0 | 26.4 | 0.0 | 5.68 | 3.06 | 103 | 0.10 | 0.9 | idioms, omissions, voice |
 | 63 | **Shisa-v2.1-lfm2-1.2B** (Q4_K_M) | 12.8 | 0.5 | 25.1 | 19.7 | 1.6 | 6.39 | 6.06 | 64 | 0.07 | 1.1 | additions, formatting, voice |
 | 64 | **Qwen3-0.6B** (Q4_K_M) | 5.5 | 2.5 | 8.4 | 2.8 | 0.0 | 2.98 | 2.90 | 172 | 0.05 | 0.9 | omissions, voice, idioms |
+| · | **MiniCPM5-15B-A2.5B** (Q4_K_M) | — | 65.5 | — | — | — | 8.90 | 7.74 | 13 | 0.10 | 8.8 | idioms, voice, who did what |
 
 \* Gemini: full scenes use only the first sentence of the system prompt; with the full prompt it returns some scenes untranslated.
 
@@ -171,6 +172,7 @@ Share of the 20 eval lines in each category translated well (9 or 10 out of 10).
 | Qwen3.5-0.8B (Q4_K_M) | 0% | 20% | 5% | 30% | 5% | 15% | 25% | 10% | 40% | 25% |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 10% | 10% | 10% | 20% | 15% | 15% | 25% | 15% | 25% | 20% |
 | Qwen3-0.6B (Q4_K_M) | 0% | 0% | 0% | 10% | 0% | 5% | 0% | 0% | 5% | 10% |
+| MiniCPM5-15B-A2.5B (Q4_K_M) | 45% | 55% | 65% | 90% | 95% | 70% | 70% | 60% | 85% | 80% |
 
 ## Output compliance
 
@@ -242,5 +244,6 @@ Decided mechanically, identically for every model. **Automatic zeros** are alrea
 | Qwen3.5-0.8B (Q4_K_M) | 0 | 10 | 0 | 0 |
 | Shisa-v2.1-lfm2-1.2B (Q4_K_M) | 0 | 0 | 5 | 56 |
 | Qwen3-0.6B (Q4_K_M) | 2 | 5 | 0 | 0 |
+| MiniCPM5-15B-A2.5B (Q4_K_M) | 0 | 1 | 0 | 0 |
 
 Standard: 200 eval lines judged by GPT-6.1 Sol on adequacy 0–4, pragmatics and voice 0–4, fluency 0–2; a line passes at 4, 4 and at least 1 with no commentary appended. Hard and Adult: each line has named checks, and it passes when every check passes (uncertain is not a pass); a Hard line also fails if the reply carries leaked prompt headers, the Japanese echoed back or extra dialogue turns. A line the model failed to produce fails (scores 0 out of 10). Speed is the median time to finish a line with 6 lines of history on an RTX 3090.
