@@ -3751,6 +3751,62 @@
    "base_repo": "Qwen/Qwen4-35B-A3B",
    "license": "apache-2.0",
    "developer": "SC117"
+  },
+  {
+   "rank": 76,
+   "model": "MiniCPM5-15B-A2.5B",
+   "family": "MiniCPM",
+   "total_params_b": 15,
+   "active_params_b": 2.5,
+   "quant_repo": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+   "preferred_quant": "Q4_K_M",
+   "original_repo": "openbmb/MiniCPM5-15B-A2.5B",
+   "inclusion_reason": "mid-sized MoE (15B total / 2.5B active, 9.1 GB at Q4_K_M) between the 12B dense and 26B-A4B tiers; a LAN-router candidate if its Japanese holds up (card tags English/Chinese only)",
+   "tier": "A",
+   "special_notes": "official openbmb GGUF; needs llama.cpp b12847+ (minicpm5_moe arch), run on ~/llama.cpp-qwen4. Thinking on by default; screen runs thinking off (enable_thinking false + --reasoning off). Card warns min_p 0.05 can loop; screen is temperature 0.",
+   "lineage": null,
+   "quant_publisher": "openbmb (official)",
+   "gguf_repo_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF",
+   "original_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "repro_status": "HUB_QUANT_ATTESTED",
+   "quant_file": [
+    "MiniCPM5-15B-A2.5B-Q4_K_M.gguf"
+   ],
+   "quant_size_gb": 9.12,
+   "exact_file_url": null,
+   "listed_file_name": null,
+   "listed_size_gb": null,
+   "listed_source_url": null,
+   "web_spotchecked": null,
+   "model_repo_sha": "b88a7997e986940c7c55bb6f584ff73d2322ae66",
+   "selected_quant_policy": null,
+   "deck_default_candidate": null,
+   "deck_note": null,
+   "small_model_high_quant_challenger": null,
+   "runtime_validated": null,
+   "translation_quality_measured": null,
+   "eligibility_lane": null,
+   "eligibility_evidence_url": null,
+   "prompt_style": "chat",
+   "canary_required": null,
+   "repo_declared_parents": null,
+   "lineage_attestation": null,
+   "repository_downloads_30d": null,
+   "selected_quant": "Q4_K_M",
+   "non_default_fallback": null,
+   "quant_files_count": 1,
+   "hf_paths": [
+    "MiniCPM5-15B-A2.5B-Q4_K_M.gguf"
+   ],
+   "file_sizes_bytes": [
+    9115883936
+   ],
+   "quant_sha256": [
+    "658e7b698a9ad0a7bd061b9a676a48c5c6acc0cf8bb98e327d6b3c8b306cf523"
+   ],
+   "base_repo": "openbmb/MiniCPM5-15B-A2.5B",
+   "license": "apache-2.0",
+   "developer": "openbmb"
   }
  ],
  "notes": "Exactly 50. Original adaptation-base controls restored. Prioritization ≠ proven performance. Pinned GGUF attestation before trusted run.",

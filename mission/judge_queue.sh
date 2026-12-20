@@ -47,6 +47,7 @@ QUEUE=(
   # thinking ON (user, 2026-12-12: qualified like a quant, a +think build of the family): 4096-token cap, 8K context
   screen_variants/think/74_Qwen4-35B-A3B
   screen_variants/think/03_Qwen3.6-35B-A3B
+  screen/76_MiniCPM5-15B-A2.5B
   screen/05_Gemma_4_26B-A4B_IT
   # the two strongest dense candidates: existing Q4 responses (same footing as every other model)
   screen/01_Qwen3.8-27B
