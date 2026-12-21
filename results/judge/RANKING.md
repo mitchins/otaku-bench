@@ -31,7 +31,7 @@ Sorted by **Overview**. Pass % is the share of lines translated in full: meaning
 | 25 | **GLM-4.7-Flash** (Q4_K_M) | 67.3 | 70.0 | 64.7 | 65.3 | 0.0 | 9.05 | 8.90 | 9 | 0.18 | 17.5 | idioms, voice, ambiguity |
 | 26 | **Sugoi-14B-Ultra** (Q4_K_M) | 67.1 | 66.5 | 67.7 | 70.8 | 0.0 | 9.05 | 8.90 | 9 | 0.30 | 8.8 | voice, idioms, additions |
 | 27 | **TranslateGemma 27B IT** (Q4_K_M) | 65.5 | 71.0 | 59.9 | 44.4 | 0.0 | 9.33 | 9.39 | 3 | 0.57 | 16.7 | voice, idioms, omissions |
-| 28 | **MiniCPM5-15B-A2.5B** (Q4_K_M) | 65.1 | 65.5 | 64.7 | — | — | 8.90 | 7.74 | 13 | 0.10 | 8.8 | idioms, voice, who did what |
+| 28 | **MiniCPM5-15B-A2.5B** (Q4_K_M) | 65.1 | 65.5 | 64.7 | 65.3 | 0.0 | 8.90 | 7.74 | 13 | 0.10 | 8.8 | idioms, voice, who did what |
 | 29 | **TranslateGemma 12B IT** (Q4_K_M) | 64.6 | 67.5 | 61.7 | 47.2 | 0.0 | 9.20 | 8.87 | 6 | 0.30 | 7.8 | voice, idioms, additions |
 | 30 | **CAT-Translate-7B** (Q4_K_M) | 64.5 | 65.5 | 63.5 | 65.3 | 0.0 | 9.00 | 8.87 | 9 | 0.14 | 4.8 | idioms, voice, who did what |
 | 31 | **Shisa-v2.1-qwen3-8B** (Q4_K_M) | 61.9 | 65.0 | 58.7 | 50.0 | 0.0 | 9.04 | 8.16 | 12 | 0.17 | 5.0 | additions, idioms, omissions |
