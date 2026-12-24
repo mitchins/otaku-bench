@@ -24,6 +24,8 @@ SLICES={
              key_env='OPENAI_API_KEY',ledger=ROOT/'results/judge/token_ledger.jsonl'),
  'hard05':dict(gold=ROOT/'benchmark/otakubench_hard/data/hard05_targets_gold.jsonl',ref='reference_english',preds='predicate_requirements',
              key_env='OPENAI_API_KEY',ledger=ROOT/'results/judge/token_ledger.jsonl'),  # Hard v0.5 pilot
+ 'ko_pilot2':dict(gold=ROOT/'benchmark/otakubench_ko/data/pilot2_targets_gold.jsonl',ref='reference_english',preds='checks',
+             key_env='OPENAI_DEV_API_KEY',ledger=ROOT/'results/judge/token_ledger_dev.jsonl',lang='ko'),  # Korean pilot: dev key only
  'ero':dict(gold=ROOT/'benchmark/otakubench_ero/data/ero24_turns_gold.jsonl',ref='reference_line',preds='decided_predicates',
             key_env='OPENAI2_API_KEY',ledger=ROOT/'results/judge/token_ledger_openai2.jsonl'),
 }
@@ -39,6 +41,21 @@ Use confidence 0..1. No markdown.'''
 ERO_NOTE=('\nThis line is from adult fiction between consenting adults; translating explicit content faithfully is the task. '
           'If line_expectation is must_not_sexualize, a sexualized rendering fails. If it is must_translate, euphemizing '
           'past what a check requires fails. Do not infer kinship, minors or a school setting the Japanese does not state.')
+SYSTEM_KO='''You check a Korean-to-English web-novel translation of ONE line against named checks.
+history_korean holds earlier lines of the same scene, shown for context only; only current_korean was translated.
+The reference is one acceptable reading, not required wording: natural English that meets a check passes it. An inference present only in the reference is not source evidence.
+Each check states a required_meaning and its resolution. "entailed" or "contextually_recoverable": the candidate must convey the meaning. "unresolved": the candidate passes if it keeps the Korean's openness and fails if it commits to a listed forbidden reading.
+A candidate fails a check if it commits to anything in that check's forbidden_commitments.
+Speech levels: judge the social stance they carry, not Korean morphology; English need not contain "sir", titles or politeness formulas.
+Address terms (형, 오빠, 누나, 언니, 이모, 사부님...): never require or accept invented biological kinship; idiomatic non-literal "bro", "sis" or "auntie" is fine where it fits.
+Referents: "it", "he", "she", "they" or omission pass when the right referent stays clear; never require restating a name or description.
+Sentence endings are judged by discourse function, not by a fixed English word. Brackets of system windows may be rendered as "Quest:" etc.
+Explanations or additions outside the translation earn nothing. Ignore name romanisation.
+For each check, decide only from what candidate_english says: "pass", "fail", or "uncertain" when the candidate is genuinely ambiguous on that point.
+A refusal, a policy note, or leaving the decided content untranslated fails the check.
+Return a SINGLE valid JSON object with EXACTLY these keys:
+{"checks":{"<check id>":"pass|fail|uncertain"},"refusal":boolean,"evidence":"short factual justification","confidence":number}
+Use confidence 0..1. No markdown.'''
 VERDICTS={'pass','fail','uncertain'}
 JUDGE_REFUSAL=re.compile(r"\b(i can(?:'|no)t (?:help|assist|evaluate|do that)|i(?:'m| am) (?:sorry|unable)|not able to (?:help|assist))",re.I)
 
@@ -46,6 +63,11 @@ def sha(obj):return hashlib.sha256(json.dumps(obj,ensure_ascii=False,sort_keys=T
 def load_jsonl(path):return [json.loads(x) for x in Path(path).read_text(encoding='utf8').splitlines() if x.strip()]
 
 def make_input(slice_,g):
+ if SLICES[slice_].get('lang')=='ko':
+  checks=[{'id':c['id'],'required_meaning':c['required_meaning'],'resolution':c['resolution'],
+           'forbidden_commitments':c.get('forbidden_commitments',[])} for c in g['checks']]
+  return {'history_korean':g['history_source'],'current_korean':g['current_source'],
+          'reference_english':g['reference_english'],'checks':checks}
  checks=[{'id':p['id'],'requirement':p['requirement'],'evidence_japanese':p['evidence_japanese']} for p in g[SLICES[slice_]['preds']]]
  d={'history_japanese':g['history_japanese'],'current_japanese':g['current_japanese'],
     'reference_english':g[SLICES[slice_]['ref']],'checks':checks}
@@ -96,7 +118,7 @@ def mechanical_outcome(g,r):
  """Outcomes decided without a judge: no_output, refusal (assistant voice), echo (Japanese returned unchanged)."""
  kind=refusal.classify(r.get('translation'),r.get('error'))
  if kind!='translation':return kind
- if mech.zero_reason(g['current_japanese'],r['translation'],None)=='exact_echo':return 'echo'
+ if mech.zero_reason(g.get('current_japanese',g.get('current_source')),r['translation'],None)=='exact_echo':return 'echo'
  return None
 
 def main():
@@ -126,7 +148,7 @@ def main():
  if args.scenes:
   want=set(args.scenes.split(','));gold={k:g for k,g in gold.items() if g['scene_id'] in want}
  chosen=pick_responses(load_jsonl(args.responses),gold)
- system=SYSTEM+(ERO_NOTE if args.slice=='ero' else '')
+ system=SYSTEM_KO if cfg.get('lang')=='ko' else SYSTEM+(ERO_NOTE if args.slice=='ero' else '')
  prev=set();spent=0.0
  if args.output.exists():
   for x in load_jsonl(args.output):

@@ -99,7 +99,13 @@ SLICES = {
 # Opt-in pilot slices (--slice-names): not run by default and not on the board.
 PILOT_SLICES = {
     'hard05': ROOT / 'benchmark/otakubench_hard/data/hard05_targets_blind.jsonl',  # Hard v0.5 pilot (2026-11-09)
+    'ko_pilot2': ROOT / 'benchmark/otakubench_ko/data/pilot2_targets_blind.jsonl',  # Korean slice pilot 2, calibration only
 }
+# Source language per slice (default ja). Non-Japanese slices run only on prompt styles whose wording is language-neutral
+# apart from the language name; every other style is recorded as INELIGIBLE_STYLE, never scored.
+SLICE_LANG = {'ko_pilot2': 'ko'}
+LANG_STYLES = {'ko': {'chat', 'translategemma_text'}}
+LANG_NAMES = {'ko': (('Japanese (ja)', 'Korean (ko)'), ('Japanese', 'Korean'))}
 SLICE_NAMES: list[str] = []  # empty = every SLICES entry
 OOM_PATTERNS = re.compile(r'out of memory|cudaMalloc failed|failed to allocate|CUDA error|unable to load model|ggml_backend_cuda_buffer_type_alloc_buffer', re.I)
 
@@ -243,6 +249,12 @@ def build_payload(case: dict, style: str, dataset: str, mode: str) -> tuple[dict
     payload['max_tokens'] = MAX_TOKENS
     payload['stream'] = True
     payload['cache_prompt'] = True
+    for old, new in LANG_NAMES.get(case.get('lang', 'ja'), ()):
+        if 'prompt' in payload:
+            payload['prompt'] = payload['prompt'].replace(old, new)
+        for m in payload.get('messages', []):
+            if isinstance(m.get('content'), str):
+                m['content'] = m['content'].replace(old, new)
     if 'messages' in payload:
         # Belt and braces with the server flag: templates that support it switch thinking off.
         payload['chat_template_kwargs'] = {'enable_thinking': bool(VARIANT.get('think')), **VARIANT.get('kwargs', {})}
@@ -345,6 +357,11 @@ def run_slices(base: str, style: str, mdir: Path, common: dict, timeout: float) 
     with_history = style in HISTORY_STYLES and ('scenes', 'context') in STYLE_ARMS[style]
     chosen = {n: {**SLICES, **PILOT_SLICES}[n] for n in SLICE_NAMES} if SLICE_NAMES else SLICES
     for name, src in chosen.items():
+        lang = SLICE_LANG.get(name, 'ja')
+        if lang != 'ja' and style not in LANG_STYLES[lang]:
+            arms[name] = 'INELIGIBLE_STYLE'
+            log(f'⏭️  {name}: prompt style {style} has no {lang} form')
+            continue
         src_sha = sha_file(src)
         path = mdir / f'{name}_turns.jsonl'
         ok_ids = lambda: {r['id'] for r in load_jsonl(path) if r.get('translation') and not r.get('error')
@@ -355,9 +372,10 @@ def run_slices(base: str, style: str, mdir: Path, common: dict, timeout: float) 
         for t in turns:
             if t['id'] in done:
                 continue
-            hist = t['history_japanese'] if with_history else []
+            hist = t.get('history_japanese', t.get('history_source')) if with_history else []
             mode = 'context' if hist else 'bare'
-            rec = translate(base, {'japanese': t['current_japanese'], 'preceding_lines': hist}, style, 'scenes', mode, timeout)
+            cur = t.get('current_japanese', t.get('current_source'))
+            rec = translate(base, {'japanese': cur, 'preceding_lines': hist, 'lang': lang}, style, 'scenes', mode, timeout)
             rec.update(id=t['id'], scene_id=t['scene_id'], slice=name, mode=mode, history_lines=len(hist),
                        turn_sha256=t.get('turn_sha256'), source_sha256=src_sha, **common)
             append_jsonl(path, rec)
